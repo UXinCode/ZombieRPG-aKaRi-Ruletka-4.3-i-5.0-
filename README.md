@@ -1,4 +1,4 @@
-# ZombieRPG aKaRi | Ruletka
+# ZombieRPG | Ruletka
 
 Autorska ruletka AP pod **Zombie Plague 4.3** i **Zombie Plague 5.0**.  
 Pisana pod mój serwer ZombieRPG. Prace nad serwerem wstrzymałem — kod zostawiam publicznie.
